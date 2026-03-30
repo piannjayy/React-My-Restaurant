@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+/* Global Reset */
+button, input, textarea, select {
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+:root {
+  /* LIGHT THEME VARIABLES - Clean Monochrome */
+  --bg-color: #ffffff;
+  --text-color: #111111;
+  --text-muted: #6b7280;
+  --card-bg: #ffffff;
+  --card-bg-transparent: rgba(255, 255, 255, 0.85);
+  --border-color: #e5e7eb;
+  --input-bg: #f9fafb;
+  --primary-color: #111111;
+  --primary-color-alpha: rgba(17, 17, 17, 0.05);
+  --gradient-primary: #111111;
+  --btn-bg: #111111;
+  --btn-text: #ffffff;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+}
+
+.app-theme.dark {
+  /* DARK THEME VARIABLES - Clean Monochrome */
+  --bg-color: #0a0a0a;
+  --text-color: #ffffff;
+  --text-muted: #9ca3af;
+  --card-bg: #171717;
+  --card-bg-transparent: rgba(23, 23, 23, 0.85);
+  --border-color: #262626;
+  --input-bg: #171717;
+  --primary-color: #ffffff;
+  --primary-color-alpha: rgba(255, 255, 255, 0.05);
+  --gradient-primary: #ffffff;
+  --btn-bg: #ffffff;
+  --btn-text: #0a0a0a;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.6), 0 2px 4px -1px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.6), 0 10px 10px -5px rgba(0, 0, 0, 0.5);
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-theme {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.page-container {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2, h3, h4 {
+  color: var(--text-color);
+  transition: color 0.4s ease;
+}
+
+p {
+  color: var(--text-muted);
+  transition: color 0.4s ease;
+}
+
+.main-btn {
+  background: var(--btn-bg) !important;
+  color: var(--btn-text) !important;
+  border: 1px solid transparent !important;
+  font-weight: 500 !important;
+  font-size: 1rem !important;
+  cursor: pointer;
+  border-radius: 8px !important;
+  transition: transform 0.2s ease, opacity 0.2s ease !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.main-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}

@@ -1,0 +1,113 @@
+.detail-page {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+
+  .loading-state, .error-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--text-muted);
+  }
+
+  .detail-top-bar {
+    margin-bottom: 24px;
+
+    .back-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border: 1px solid var(--border-color);
+      background: var(--card-bg-transparent);
+      backdrop-filter: blur(12px);
+      border-radius: 99px;
+      color: var(--text-color);
+      font-weight: 500;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: var(--input-bg);
+        transform: translateX(-4px);
+        box-shadow: var(--shadow-sm);
+      }
+    }
+  }
+
+  .detail-content {
+    background: var(--card-bg-transparent);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+
+    .detail-image-wrapper {
+      width: 100%;
+      height: 400px;
+      overflow: hidden;
+
+      .main-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    .detail-info {
+      padding: 40px;
+
+      h1 {
+        margin: 0 0 20px;
+        font-size: 2.5rem;
+        background: var(--gradient-primary);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+
+      .meta-badges {
+        display: flex;
+        gap: 16px;
+        margin-bottom: 32px;
+        flex-wrap: wrap;
+
+        .badge {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          padding: 8px 16px;
+          background: var(--input-bg);
+          border-radius: 99px;
+          font-weight: 500;
+          color: var(--text-color);
+          border: 1px solid var(--border-color);
+
+          svg {
+            color: var(--text-muted);
+          }
+
+          &.rating-badge {
+            svg {
+              color: #eab308;
+            }
+          }
+        }
+      }
+
+      .description-section {
+        h3 {
+          font-size: 1.5rem;
+          margin-bottom: 16px;
+        }
+
+        .description {
+          line-height: 1.8;
+          font-size: 1.1rem;
+          color: var(--text-muted);
+        }
+      }
+    }
+  }
+}
